@@ -1,0 +1,22 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(to right, darkorange, darkblue);
+    display: flex;
+    justify-content: space-evenly;    
+    align-items: center;
+    flex-direction: column;
+    height: 90vh;
+}
+
+#tetris {
+    background-color: black;
+    border: 2px solid darkorange;
+    border-radius: 10px;
+    box-shadow: 0 0 10px 0 lightgrey;
+}
